@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Cloudflare deployment artifacts and local secrets
+.open-next/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.vercel/
+cloudflare-env.d.ts

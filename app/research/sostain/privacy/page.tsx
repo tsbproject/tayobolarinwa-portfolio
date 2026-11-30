@@ -71,7 +71,7 @@ export default function SostainPrivacyPage() {
           <h2 className="text-xl font-semibold text-slate-950">Storage, access and service providers</h2>
           <p className="mt-2">
             Research responses, consent records and optional contact details are stored in an
-            access-controlled PostgreSQL database provided by Neon. The site is hosted by Vercel;
+            access-controlled PostgreSQL database provided by Neon. The site is hosted on Cloudflare Workers;
             Cloudflare provides security challenges and Upstash provides rate limiting.
             Access to administrative research information is restricted. Standard CSV and Excel reports
             exclude names, direct contact information and response identifiers, although combinations
@@ -101,7 +101,7 @@ export default function SostainPrivacyPage() {
           </p>
           <p className="mt-2">
             If you did not provide contact details, identifying and verifying your particular response
-            may be difficult. We will assess requests individually and will not disclose other participants'
+            may be difficult. We will assess requests individually and will not disclose other participants&apos;
             information. You may also raise a complaint with the Nigeria Data Protection Commission.
           </p>
         </section>

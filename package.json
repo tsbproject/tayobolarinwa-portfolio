@@ -6,11 +6,17 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "opennextjs-cloudflare preview",
+    "cf:typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "cf:cache": "opennextjs-cloudflare populateCache local",
+    "cf:prepare": "npm run cf:build && npm run cf:cache"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",
     "@neondatabase/serverless": "^1.2.0",
+    "@opennextjs/cloudflare": "1.20.19",
     "@react-email/components": "^1.0.12",
     "@react-email/render": "^2.1.0",
     "clsx": "^2.1.1",
@@ -37,6 +43,12 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "4.169.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "unrs-resolver@1.12.2": true,
+    "workerd@1.20261127.1": true
   }
 }

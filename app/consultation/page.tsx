@@ -1,7 +1,7 @@
 import ConsultationHero from "@/components/consultation/ConsultationHero";
 import ConsultationServices from "@/components/consultation/ConsultationService";
 import ConsultationProcess from "@/components/consultation/ConsultationProcess";
-import ContactForm from "@/components/contact/ContactForm";
+import ConsultationUnavailable from "@/components/contact/ConsultationUnavailable";
 
 export default function ConsultationPage() {
   return (
@@ -9,7 +9,7 @@ export default function ConsultationPage() {
       <ConsultationHero />
       <ConsultationServices />
       <ConsultationProcess />
-      <ContactForm />
+      <ConsultationUnavailable />
     </>
   );
 }

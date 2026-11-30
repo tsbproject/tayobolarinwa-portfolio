@@ -1,4 +1,4 @@
-import { resendProvider } from "../providers/resend.provider";
+import { getResendProvider } from "../providers/resend.provider";
 
 export interface SendEmailOptions {
   from: string;
@@ -16,7 +16,7 @@ export class EmailService {
   }: SendEmailOptions) {
 
     const response =
-      await resendProvider.emails.send({
+      await getResendProvider().emails.send({
 
         from,
 
